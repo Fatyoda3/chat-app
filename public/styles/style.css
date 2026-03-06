@@ -1,0 +1,54 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+#container {
+  width: 100vw;
+  height: 100vh;
+  background-color: aliceblue;
+}
+
+.msg-area {
+  width: 100%;
+  height: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  color: white;
+  font-size: 20px;
+  overflow: auto;
+  padding: 2em;
+}
+
+.msg-field {
+  width: 80%;
+  height: 8%;
+}
+
+.send-btn {
+  width: 20%;
+  height: 8%;
+}
+
+.self {
+  width: max-content;
+  padding: 1em;
+  background-color: rgb(26, 225, 109);
+  border-radius: 20%;
+  align-self: flex-end;
+}
+
+.name{
+  padding-bottom: 1em;
+  color: black;
+}
+.other {
+  width: max-content;
+  padding: 1em;
+  background-color: rgb(31, 206, 147);
+  border-radius: 20%;
+  align-self: flex-start;
+}
